@@ -1,0 +1,9 @@
+[project]
+name = "arco-censo-data-engineering-case"
+version = "0.1.0"
+description = "Mini pipeline de engenharia de dados para os Microdados do Censo Escolar 2025."
+requires-python = ">=3.10"
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]

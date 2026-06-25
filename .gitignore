@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+
+# Environment
+.env
+
+# Raw data should not be committed
+/data/raw/*
+!/data/raw/.gitkeep
+
+# Local outputs
+outputs/
+*.log
+
+# OS
+.DS_Store
+Thumbs.db

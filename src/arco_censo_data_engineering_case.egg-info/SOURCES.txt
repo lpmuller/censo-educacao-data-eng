@@ -1,0 +1,15 @@
+README.md
+pyproject.toml
+src/arco_censo_data_engineering_case.egg-info/PKG-INFO
+src/arco_censo_data_engineering_case.egg-info/SOURCES.txt
+src/arco_censo_data_engineering_case.egg-info/dependency_links.txt
+src/arco_censo_data_engineering_case.egg-info/top_level.txt
+src/censo_pipeline/__init__.py
+src/censo_pipeline/checks.py
+src/censo_pipeline/config.py
+src/censo_pipeline/db.py
+src/censo_pipeline/ingest.py
+src/censo_pipeline/pipeline.py
+src/censo_pipeline/source.py
+src/censo_pipeline/utils.py
+tests/test_utils.py

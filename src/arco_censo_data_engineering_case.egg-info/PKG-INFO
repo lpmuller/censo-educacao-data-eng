@@ -1,0 +1,5 @@
+Metadata-Version: 2.4
+Name: arco-censo-data-engineering-case
+Version: 0.1.0
+Summary: Mini pipeline de engenharia de dados para os Microdados do Censo Escolar 2025.
+Requires-Python: >=3.10
